@@ -4,6 +4,7 @@
 [![Zero Bloatware](https://shields.io)](https://github.com)
 [![License: MIT](https://shields.io)](LICENSE)
 
+
 A lightweight, **100% open-source** maintenance, gaming optimization, and security toolkit for Windows 11. Built purely with native Windows commands—**no third-party software installation required.**
 
 Windows 11 için tamamen yerel Windows komutlarıyla hazırlanmış, **%100 açık kaynaklı**, hafif bir bakım, oyun optimizasyonu ve güvenlik aracıdır. **Üçüncü taraf yazılım kurulumu gerektirmez.**
