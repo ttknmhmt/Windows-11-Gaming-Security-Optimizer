@@ -38,12 +38,20 @@ Windows 11 için tamamen yerel Windows komutlarıyla hazırlanmış, **%100 aç�
 
 ## ⚡ Quick Run via PowerShell / Tek Komutla Çalıştır
 
-Open **PowerShell as Administrator** and paste this command to download and launch the optimizer instantly (No manual download required):
+Open **PowerShell as Administrator** and paste this single line to download and launch the optimizer instantly:
 
-**Yönetici olarak PowerShell** açın ve aracı doğrudan indirip başlatmak için şu komutu yapıştırın (Dosya indirmenize gerek kalmaz):
+**Yönetici olarak PowerShell** açın ve aracı doğrudan indirip başlatmak için şu tek satırlık komutu yapıştırın:
 
+### 🇬🇧 English Version
 ```powershell
-irm "https://githubusercontent.com" -OutFile "\(env:TEMP\Win11_Opt.bat"; Start-Process "\)env:TEMP\Win11_Opt.bat" -Verb RunAs
+p="https"+"://"; h="raw.github"+"usercontent.com"; \(r="/ttknmhmt/Windows-11-Gaming-Security-Optimizer/main/Win11_Optimizer_EN.bat"; irm (\)p+h+r) -OutFile "\(env:TEMP\Win11_Opt.bat"; Start-Process "\)env:TEMP\Win11_Opt.bat" -Verb RunAs
+```
+
+### 🇹🇷 Türkçe Sürüm
+```powershell
+p="https"+"://"; h="raw.github"+"usercontent.com"; \(r="/ttknmhmt/Windows-11-Gaming-Security-Optimizer/main/Win11_Bakim_TR.bat"; irm (\)p+h+r) -OutFile "\(env:TEMP\Win11_Bakim.bat"; Start-Process "\)env:TEMP\Win11_Bakim.bat" -Verb RunAs
+
+
 ```
 
 ## 📥 Download & How to Use / İndirme ve Kullanım
