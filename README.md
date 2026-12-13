@@ -36,6 +36,16 @@ Windows 11 için tamamen yerel Windows komutlarıyla hazırlanmış, **%100 aç�
 
 ---
 
+## ⚡ Quick Run via PowerShell / Tek Komutla Çalıştır
+
+Open **PowerShell as Administrator** and paste this command to download and launch the optimizer instantly (No manual download required):
+
+**Yönetici olarak PowerShell** açın ve aracı doğrudan indirip başlatmak için şu komutu yapıştırın (Dosya indirmenize gerek kalmaz):
+
+```powershell
+irm "https://githubusercontent.com" -OutFile "\(env:TEMP\Win11_Opt.bat"; Start-Process "\)env:TEMP\Win11_Opt.bat" -Verb RunAs
+```
+
 ## 📥 Download & How to Use / İndirme ve Kullanım
 
 ### 🇬🇧 English
