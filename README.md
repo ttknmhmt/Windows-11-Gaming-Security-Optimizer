@@ -1,8 +1,8 @@
 # 🚀 Windows 11 All-in-One Gaming, GPU & Security Optimizer
 
-[![Windows 11](https://shields.io)](https://microsoft.com)
-[![Zero Bloatware](https://shields.io)](https://github.com)
-[![License: MIT](https://shields.io)](LICENSE)
+![Windows 11](https://shields.io)
+![Zero Bloatware](https://shields.io)
+![License MIT](https://shields.io)
 
 
 A lightweight, **100% open-source** maintenance, gaming optimization, and security toolkit for Windows 11. Built purely with native Windows commands—**no third-party software installation required.**
