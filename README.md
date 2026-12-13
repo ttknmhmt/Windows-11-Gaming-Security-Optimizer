@@ -9,14 +9,14 @@ A lightweight, **100% open-source** maintenance, gaming optimization, and securi
 
 Windows 11 için tamamen yerel Windows komutlarıyla hazırlanmış, **%100 açık kaynaklı**, hafif bir bakım, oyun optimizasyonu ve güvenlik aracıdır. **Üçüncü taraf yazılım kurulumu gerektirmez.**
 
-💖 **Support This Project / Projeyi Destekle:**  
-[![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com)
 
 ---
 
 ## 🖥️ Preview / Ekran Görüntüsü
 
-![Windows 11 Optimizer Preview](Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-12-13%20143330.png)
+
+![Windows 11 Optimizer Preview](screenshot)
+
 
 ---
 
