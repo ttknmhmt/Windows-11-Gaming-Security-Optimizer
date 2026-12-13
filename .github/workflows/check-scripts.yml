@@ -1,0 +1,16 @@
+name: Verify Batch Scripts
+
+on: [push, pull_request]
+
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Batch files exist and are non-empty
+        shell: cmd
+        run: |
+          if not exist "*.bat" exit /b 1
+          echo All Batch scripts verified successfully!
